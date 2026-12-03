@@ -1,6 +1,5 @@
 -Hi, I’m Ben Gerraty
--I’m interested in the mathematical physics, specifically conformal field theory
--I’m currently a graduate student at the University of Melbourne
+-I’m postdoc researcher at the University of Amsterdam, researching singular learning theory.
 -You can reach me on benjaminkgerraty@gmail.com
 
 <!---
